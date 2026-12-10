@@ -7,9 +7,9 @@
 [Mohammad Saeid](http://m-saeid.github.io/) &nbsp;·&nbsp; [Amir Salarpour](https://asalarpour.github.io/) &nbsp;·&nbsp; [Pedram MohajerAnsari](https://pedram-mohajer.github.io/) &nbsp;·&nbsp; [Mert D. Pesé](https://mpese.com/)
 
 <br>
-
+[https://openreview.net/forum?id=vK7LWQHktB#discussion](https://openreview.net/forum?id=vK7LWQHktB)
 <a href="https://m-saeid.github.io/TopoPT/"><img src="https://img.shields.io/badge/Project%20Page-TopoPT-9e1b2c?style=flat-square" alt="Project page"></a>
-<img src="https://img.shields.io/badge/Paper-coming%20soon-lightgrey?style=flat-square" alt="Paper: coming soon">
+<a href="https://openreview.net/forum?id=vK7LWQHktB"><img src="https://img.shields.io/badge/Paper-Available-brightgreen?style=flat-square" alt="Paper"></a>
 <a href="https://huggingface.co/cogniperceptai/TopoPT"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Checkpoints-f5a623?style=flat-square" alt="Hugging Face checkpoints"></a>
 <a href="https://github.com/m-saeid/TopoPT"><img src="https://img.shields.io/badge/GitHub-TopoPT-14202e?style=flat-square&logo=github" alt="GitHub"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2f7d4e?style=flat-square" alt="MIT license"></a>
