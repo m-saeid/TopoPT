@@ -37,10 +37,10 @@
   ],
   "isPartOf": { "@type": "Event", "name": "NeurIPS 2026" },
   "image": "https://m-saeid.github.io/TopoPT/assets/img/thumbnail.png",
-  "url": "https://m-saeid.github.io/TopoPT/"
+  "url": "https://m-saeid.github.io/TopoPT/",
+  "sameAs": "https://openreview.net/forum?id=vK7LWQHktB"
 }
 </script>
-<script src="https://slideslive.com/embed_presentation.js"></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,14 +104,12 @@
     </div>
 
     <div class="links">
-      <!-- Paper, OpenReview and Video switch on from assets/config.js. -->
-      <a class="btn primary" href="https://openreview.net/forum?id=vK7LWQHktB" data-link="paper" aria-disabled="true">Paper</a>
+      <a class="btn primary" href="https://openreview.net/forum?id=vK7LWQHktB" target="_blank" rel="noopener">Paper</a>
       <a class="btn primary" href="https://github.com/m-saeid/TopoPT">Code</a>
       <a class="btn" href="https://huggingface.co/cogniperceptai/TopoPT">Checkpoints</a>
-      <a class="btn" href="#presentation" data-link="video">Video</a>
+      <a class="btn" href="#presentation">Video</a>
       <a class="btn" href="#slides">Slides</a>
       <a class="btn" href="#poster">Poster</a>
-      <a class="btn" href="#" data-link="openreview" hidden>OpenReview</a>
       <a class="btn" href="#cite">BibTeX</a>
     </div>
 
@@ -387,31 +385,32 @@
       <p>Materials from our NeurIPS 2026 presentation.</p>
     </div>
 
-    <!--
-    <div class="video" id="video" data-state="empty">
+    <!-- The SlidesLive owner has not allowed embedding on m-saeid.github.io, so the talk opens on SlidesLive.
+         If they allow the domain later, replace the .video block below with this embed (and add
+         <script src="https://slideslive.com/embed_presentation.js"></script> in <head>):
+
+    <div class="video" id="video">
+      <div id="presentation-embed-39097044"></div>
+    </div>
+    <script>
+      new SlidesLiveEmbed('presentation-embed-39097044', {
+        presentationId: '39097044', autoPlay: false, verticalEnabled: true,
+        allowHiddenControlsWhenPaused: true, hideTitle: true
+      });
+    </script>
+    -->
+    <div class="video" id="video" data-state="ready">
       <div class="video-stage">
         <img class="video-poster" src="assets/img/thumbnail.png" alt="" decoding="async">
-        <div class="video-msg"><strong>Presentation video</strong><span>The recording will appear here once it is available.</span></div>
-        <button class="video-play" type="button" aria-label="Play the presentation video" hidden>
+        <a class="video-play" href="https://slideslive.com/39097044" target="_blank" rel="noopener" aria-label="Watch the presentation video on SlidesLive (opens in a new tab)">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
-        </button>
+        </a>
+      </div>
+      <div class="poster-actions">
+        <a class="icon-btn" href="https://slideslive.com/39097044" target="_blank" rel="noopener">Watch on SlidesLive</a>
       </div>
     </div>
-    -->
-    <div class="video" id="video">
-  <div id="presentation-embed-39097044"></div>
-  </div>
-  
-  <script>
-    new SlidesLiveEmbed('presentation-embed-39097044', {
-      presentationId: '39097044',
-      autoPlay: false,
-      verticalEnabled: true,
-      allowHiddenControlsWhenPaused: true,
-      hideTitle: true
-    });
-  </script>
-    
+
     <h3 id="slides">Slides</h3>
     <div class="slides" id="slides-viewer" data-src="assets/slides/topopt-neurips2026-slides.pdf" tabindex="0" aria-label="Slide viewer. Use the left and right arrow keys to change slides.">
       <div class="slides-stage">
