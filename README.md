@@ -307,13 +307,12 @@ TopoPT builds directly on [LitePT](https://github.com/prs-eth/LitePT) and its de
 If you find this work useful, please cite:
 
 ```bibtex
-@inproceedings{
-saeid2026relational,
-title={Relational Feature Distillation for Lightweight 3D Point Cloud Segmentation},
-author={Mohammad Saeid and Amir Salarpour and Pedram MohajerAnsari and Mert D. Pes{\'e}},
-booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
-year={2026},
-url={https://openreview.net/forum?id=vK7LWQHktB}
+@inproceedings{saeid2026relational,
+  title={Relational Feature Distillation for Lightweight 3D Point Cloud Segmentation},
+  author={Mohammad Saeid and Amir Salarpour and Pedram MohajerAnsari and Mert D. Pes{\'e}},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+  year={2026},
+  url={https://openreview.net/forum?id=vK7LWQHktB}
 }
 ```
 
