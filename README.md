@@ -318,11 +318,13 @@ If you find this work useful, please cite:
 Please also cite LitePT, on which TopoPT is built:
 
 ```bibtex
-@inproceedings{yuelitept2026,
-    title={{LitePT: Lighter Yet Stronger Point Transformer}},
-    author={Yue, Yuanwen and Robert, Damien and Wang, Jianyuan and Hong, Sunghwan and Wegner, Jan Dirk and Rupprecht, Christian and Schindler, Konrad},
-    booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-    year={2026}
+@inproceedings{
+saeid2026relational,
+title={Relational Feature Distillation for Lightweight 3D Point Cloud Segmentation},
+author={Mohammad Saeid and Amir Salarpour and Pedram MohajerAnsari and Mert D. Pes{\'e}},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=vK7LWQHktB}
 }
 ```
 
