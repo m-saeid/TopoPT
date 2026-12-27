@@ -307,17 +307,6 @@ TopoPT builds directly on [LitePT](https://github.com/prs-eth/LitePT) and its de
 If you find this work useful, please cite:
 
 ```bibtex
-@inproceedings{saeid2026rfd,
-  author = {Saeid, Mohammad and Salarpour, Amir and MohajerAnsari, Pedram and Pesé, Mert D},
-  booktitle = {Annual Conference on Neural Information Processing Systems (NeurIPS'26)},
-  title = {Relational Feature Distillation for Lightweight 3D Point Cloud Segmentation},
-  year = {2026}
-}
-```
-
-Please also cite LitePT, on which TopoPT is built:
-
-```bibtex
 @inproceedings{
 saeid2026relational,
 title={Relational Feature Distillation for Lightweight 3D Point Cloud Segmentation},
@@ -325,6 +314,18 @@ author={Mohammad Saeid and Amir Salarpour and Pedram MohajerAnsari and Mert D. P
 booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
 year={2026},
 url={https://openreview.net/forum?id=vK7LWQHktB}
+}
+```
+
+Please also cite LitePT, on which TopoPT is built:
+
+```bibtex
+@inproceedings{yue2026litept,
+  title={Litept: Lighter yet stronger point transformer},
+  author={Yue, Yuanwen and Robert, Damien and Wang, Jianyuan and Hong, Sunghwan and Wegner, Jan Dirk and Rupprecht, Christian and Schindler, Konrad},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  pages={24173--24184},
+  year={2026}
 }
 ```
 
