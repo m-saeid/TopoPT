@@ -7,8 +7,9 @@
 [Mohammad Saeid](http://m-saeid.github.io/) &nbsp;·&nbsp; [Amir Salarpour](https://asalarpour.github.io/) &nbsp;·&nbsp; [Pedram MohajerAnsari](https://pedram-mohajer.github.io/) &nbsp;·&nbsp; [Mert D. Pesé](https://mpese.com/)
 
 <br>
+
 <a href="https://m-saeid.github.io/TopoPT/"><img src="https://img.shields.io/badge/Project%20Page-TopoPT-9e1b2c?style=flat-square" alt="Project page"></a>
-<a href="https://openreview.net/forum?id=vK7LWQHktB"><img src="https://img.shields.io/badge/Paper-Available-brightgreen?style=flat-square" alt="Paper"></a>
+<a href="https://openreview.net/forum?id=vK7LWQHktB"><img src="https://img.shields.io/badge/Paper-OpenReview-8c1b2c?style=flat-square" alt="Paper on OpenReview"></a> <a href="https://neurips.cc/virtual/2026/loc/atlanta/poster/148750"><img src="https://img.shields.io/badge/NeurIPS-2026%20page-1f6feb?style=flat-square" alt="NeurIPS 2026 page"></a>
 <a href="https://huggingface.co/cogniperceptai/TopoPT"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Checkpoints-f5a623?style=flat-square" alt="Hugging Face checkpoints"></a>
 <a href="https://github.com/m-saeid/TopoPT"><img src="https://img.shields.io/badge/GitHub-TopoPT-14202e?style=flat-square&logo=github" alt="GitHub"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2f7d4e?style=flat-square" alt="MIT license"></a>
@@ -63,9 +64,6 @@
 ## News
 
 - **Sep 24, 2026:** Accepted at NeurIPS 2026 main track as a poster.
-- **Paper:** Now available on OpenReview.
-- **Presentation Video:** Now available.
-
 
 ## Method
 
@@ -308,23 +306,22 @@ If you find this work useful, please cite:
 
 ```bibtex
 @inproceedings{saeid2026relational,
-  title={Relational Feature Distillation for Lightweight 3D Point Cloud Segmentation},
-  author={Mohammad Saeid and Amir Salarpour and Pedram MohajerAnsari and Mert D. Pes{\'e}},
-  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
-  year={2026},
-  url={https://openreview.net/forum?id=vK7LWQHktB}
+    title={Relational Feature Distillation for Lightweight 3D Point Cloud Segmentation},
+    author={Mohammad Saeid and Amir Salarpour and Pedram MohajerAnsari and Mert D. Pes{\'e}},
+    booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+    year={2026},
+    url={https://openreview.net/forum?id=vK7LWQHktB}
 }
 ```
 
 Please also cite LitePT, on which TopoPT is built:
 
 ```bibtex
-@inproceedings{yue2026litept,
-  title={Litept: Lighter yet stronger point transformer},
-  author={Yue, Yuanwen and Robert, Damien and Wang, Jianyuan and Hong, Sunghwan and Wegner, Jan Dirk and Rupprecht, Christian and Schindler, Konrad},
-  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
-  pages={24173--24184},
-  year={2026}
+@inproceedings{yuelitept2026,
+    title={{LitePT: Lighter Yet Stronger Point Transformer}},
+    author={Yue, Yuanwen and Robert, Damien and Wang, Jianyuan and Hong, Sunghwan and Wegner, Jan Dirk and Rupprecht, Christian and Schindler, Konrad},
+    booktitle={IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    year={2026}
 }
 ```
 
