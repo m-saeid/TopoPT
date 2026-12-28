@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://m-saeid.github.io/TopoPT/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TopoPT: Relational Feature Distillation for Lightweight 3D Point Cloud Segmentation">
-<meta name="twitter:image" content="https://m-.github.io/TopoPT/assets/img/thumbnail.png">
+<meta name="twitter:image" content="https://m-saeid.github.io/TopoPT/assets/img/thumbnail.png">
 
 <!-- Structured data for search engines. -->
 <script type="application/ld+json">
@@ -38,7 +38,10 @@
   "isPartOf": { "@type": "Event", "name": "NeurIPS 2026" },
   "image": "https://m-saeid.github.io/TopoPT/assets/img/thumbnail.png",
   "url": "https://m-saeid.github.io/TopoPT/",
-  "sameAs": "https://openreview.net/forum?id=vK7LWQHktB"
+  "sameAs": [
+    "https://openreview.net/forum?id=vK7LWQHktB",
+    "https://neurips.cc/virtual/2026/loc/atlanta/poster/148750"
+  ]
 }
 </script>
 
@@ -62,6 +65,46 @@
     .affil-logos .logo-crop { height: 32px; }
     .affil-logos .logo-tiger img { height: 30px; }
   }
+
+  /* ---- Polish layer ---- */
+  html { scroll-behavior: smooth; }
+  ::selection { background: var(--topo-soft); color: var(--topo); }
+  .hero { position: relative; isolation: isolate; }
+  .hero::before { /* faint point-cloud texture, fading toward the lower left */
+    content: ""; position: absolute; inset: -20px 0 auto auto; width: min(58%, 640px); height: 100%; z-index: -1;
+    background-image: radial-gradient(circle, rgba(158,27,44,.30) 1.2px, transparent 1.6px), radial-gradient(circle, rgba(47,125,78,.22) 1px, transparent 1.4px);
+    background-size: 22px 22px, 22px 22px; background-position: 0 0, 11px 11px;
+    -webkit-mask-image: radial-gradient(ellipse at 85% 10%, #000 0%, transparent 68%); mask-image: radial-gradient(ellipse at 85% 10%, #000 0%, transparent 68%);
+    pointer-events: none;
+  }
+  .hero h1 { text-wrap: balance; }
+  .btn { transition: background .2s, color .2s, border-color .2s, transform .2s, box-shadow .2s; }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 16px -8px rgba(20,32,46,.45); }
+  .btn.ghost { background: transparent; border-style: dashed; }
+  .btn.ghost:hover { background: var(--ink); border-style: solid; }
+  .facts > div { transition: transform .25s, box-shadow .25s; }
+  .facts > div:hover { transform: translateY(-2px); box-shadow: 0 14px 28px -18px rgba(20,32,46,.5); }
+  .official { list-style: none; margin: 0 0 22px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .official a { display: block; height: 100%; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--ink); transition: border-color .2s, transform .2s, box-shadow .2s; position: relative; }
+  .official a::after { content: "\2197"; position: absolute; top: 12px; right: 14px; color: var(--ink-2); transition: color .2s, transform .2s; }
+  .official a:hover { border-color: var(--topo); transform: translateY(-2px); box-shadow: 0 12px 24px -16px rgba(158,27,44,.55); }
+  .official a:hover::after { color: var(--topo); transform: translate(2px,-2px); }
+  .official b { display: block; font-weight: 700; }
+  .official span { font-family: var(--sans); display: block; font-size: .88rem; color: var(--ink-2); margin-top: 2px; }
+  .video-note { font-size: .86rem; color: var(--ink-2); flex: 1 1 18rem; }
+  .video-stage { box-shadow: 0 24px 48px -28px rgba(20,32,46,.6); }
+  .video-play { transition: transform .2s, background .2s; }
+  .video-play:hover { transform: scale(1.07); }
+  .to-top { position: fixed; right: 18px; bottom: 18px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; box-shadow: 0 8px 20px -10px rgba(20,32,46,.5); opacity: 0; transform: translateY(10px); pointer-events: none; transition: opacity .25s, transform .25s, background .2s, color .2s; z-index: 40; display: grid; place-items: center; }
+  .to-top.show { opacity: 1; transform: none; pointer-events: auto; }
+  .to-top:hover { background: var(--ink); color: #fff; }
+  .to-top svg { width: 18px; height: 18px; fill: currentColor; }
+  .progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 60; background: linear-gradient(90deg, var(--topo), var(--teacher)); transform-origin: 0 50%; transform: scaleX(0); }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .reveal { opacity: 1; transform: none; transition: none; } .btn, .facts > div, .official a { transition: none; } }
+  @media (max-width: 780px) { .hero::before { width: 90%; opacity: .6; } }
+  @media print { .to-top, .progress, .hero::before, .video-play { display: none !important; } .reveal { opacity: 1; transform: none; } }
 </style>
 </head>
 <body>
@@ -111,6 +154,7 @@
       <a class="btn" href="#slides">Slides</a>
       <a class="btn" href="#poster">Poster</a>
       <a class="btn" href="#cite">BibTeX</a>
+      <a class="btn ghost" href="https://neurips.cc/virtual/2026/loc/atlanta/poster/148750" target="_blank" rel="noopener">NeurIPS page<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7h-2V6.4l-8.3 8.3-1.4-1.4L17.6 5H14V3zM5 5h6v2H5v12h12v-6h2v8H3V5h2z"/></svg></a>
     </div>
 
     <p class="lede">TopoPT shrinks LitePT-S to TrimPT, a student with 5.84&nbsp;M parameters for semantic segmentation (7.6&nbsp;M for instance segmentation), and trains it to reproduce how the teacher&rsquo;s features relate to one another, not just their values. On ScanNet semantic segmentation it matches the full-size teacher with 2.18&times; fewer parameters and 1.96&times; fewer FLOPs.</p>
@@ -385,29 +429,22 @@
       <p>Materials from our NeurIPS 2026 presentation.</p>
     </div>
 
-    <!-- The SlidesLive owner has not allowed embedding on m-saeid.github.io, so the talk opens on SlidesLive.
-         If they allow the domain later, replace the .video block below with this embed (and add
-         <script src="https://slideslive.com/embed_presentation.js"></script> in <head>):
+    <ul class="official" aria-label="Official pages">
+      <li><a href="https://neurips.cc/virtual/2026/loc/atlanta/poster/148750" target="_blank" rel="noopener"><b>NeurIPS 2026</b><span>Poster page, talk and recording</span></a></li>
+      <li><a href="https://openreview.net/forum?id=vK7LWQHktB" target="_blank" rel="noopener"><b>OpenReview</b><span>Paper and reviews</span></a></li>
+      <li><a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148750.png?t=1795166849.2433488" target="_blank" rel="noopener"><b>Official poster</b><span>As hosted by NeurIPS</span></a></li>
+    </ul>
 
-    <div class="video" id="video">
-      <div id="presentation-embed-39097044"></div>
-    </div>
-    <script>
-      new SlidesLiveEmbed('presentation-embed-39097044', {
-        presentationId: '39097044', autoPlay: false, verticalEnabled: true,
-        allowHiddenControlsWhenPaused: true, hideTitle: true
-      });
-    </script>
-    -->
     <div class="video" id="video" data-state="ready">
       <div class="video-stage">
         <img class="video-poster" src="assets/img/thumbnail.png" alt="" decoding="async">
-        <a class="video-play" href="https://slideslive.com/39097044" target="_blank" rel="noopener" aria-label="Watch the presentation video on SlidesLive (opens in a new tab)">
+        <a class="video-play" href="https://neurips.cc/virtual/2026/loc/atlanta/poster/148750" target="_blank" rel="noopener" aria-label="Open the presentation on the NeurIPS 2026 site (opens in a new tab)">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
         </a>
       </div>
       <div class="poster-actions">
-        <a class="icon-btn" href="https://slideslive.com/39097044" target="_blank" rel="noopener">Watch on SlidesLive</a>
+        <a class="icon-btn" href="https://neurips.cc/virtual/2026/loc/atlanta/poster/148750" target="_blank" rel="noopener">Watch on the NeurIPS site</a>
+        <span class="video-note">The recording is hosted by NeurIPS; the site may ask conference attendees to sign in.</span>
       </div>
     </div>
 
@@ -436,6 +473,7 @@
       <div class="poster-actions">
         <a class="icon-btn" href="assets/poster/topopt-neurips2026-poster.png" target="_blank" rel="noopener">Open full size</a>
         <a class="icon-btn" href="assets/poster/topopt-neurips2026-poster.png" download>Download PNG</a>
+        <a class="icon-btn" href="https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148750.png?t=1795166849.2433488" target="_blank" rel="noopener">View on NeurIPS</a>
       </div>
     </figure>
   </div>
@@ -503,7 +541,7 @@ python tools/test.py \
     booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
     year={2026},
     url={https://openreview.net/forum?id=vK7LWQHktB}
-  }</code></pre></div>
+}</code></pre></div>
 
     <div class="code"><button class="copy" type="button">Copy</button><pre><code>@inproceedings{yuelitept2026,
     title={{LitePT: Lighter Yet Stronger Point Transformer}},
@@ -523,6 +561,27 @@ python tools/test.py \
   </div>
 </footer>
 
+<div class="progress" aria-hidden="true"></div>
+<button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12z"/></svg></button>
+<script>
+(function () {
+  var bar = document.querySelector(".progress"), top = document.querySelector(".to-top"), tick = false;
+  function upd() {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight, y = window.scrollY || 0;
+    bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, y / max) : 0) + ")";
+    top.classList.toggle("show", y > 700); tick = false;
+  }
+  window.addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
+  top.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+  upd();
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px" });
+    document.querySelectorAll("section .sec-head, .official, .video, .poster").forEach(function (el) {
+      if (el.getBoundingClientRect().top > innerHeight) { el.classList.add("reveal"); io.observe(el); }
+    });
+  }
+})();
+</script>
 <script src="assets/config.js"></script>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/viewer.js"></script>
